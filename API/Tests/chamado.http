@@ -1,0 +1,29 @@
+### Listar todos os chamados
+GET http://localhost:5000/api/chamado/listar
+
+### Cadastrar um novo chamado
+POST http://localhost:5000/api/chamado/cadastrar
+Content-Type: application/json
+
+{
+    "Id": 4,
+    "Descricao": "Baixar Linux",
+    "Status": "Em Atendimento"
+}
+
+### Alterar chamado
+PATCH http://localhost:5000/api/chamado/alterar/1
+Content-Type: application/json
+
+{
+    "Id": 1,
+    "Descricao": "Trocar memoria",
+    "Status": "Resolvido"
+}
+
+###Chamado Nao Resolvi
+GET http://localhost:5000/api/chamado/naoresolvidos
+
+
+###Chamado Resolvidos
+GET http://localhost:5000/api/chamado/resolvidos
